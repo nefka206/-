@@ -1,0 +1,18 @@
+# Core dependencies
+pandas>=1.5.0
+numpy>=1.23.0
+biopython>=1.79
+
+# Machine learning & statistics
+scipy>=1.9.0
+scikit-learn>=1.2.0
+
+# Visualization (for final analysis)
+matplotlib>=3.5.0
+seaborn>=0.12.0
+
+# Deep learning (for PASIFIC extractor)
+tensorflow>=2.10.0
+
+# Utilities
+tqdm>=4.64.0
