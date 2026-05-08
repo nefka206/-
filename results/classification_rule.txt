@@ -1,0 +1,59 @@
+================================================================================
+ПРАВИЛО КЛАССИФИКАЦИИ РИБОСОМНЫХ АТТЕНЮАТОРОВ ТРАНСКРИПЦИИ
+================================================================================
+
+ШАГ 1: БИОЛОГИЧЕСКИЙ ФИЛЬТР
+  Если терминатор стабильнее антитерминатора (Gfold34 >= Gfold23)
+  или отсутствует лидерный пептид (has_leader = 0)
+  → последовательность НЕ является аттенюатором
+
+ШАГ 2: НОРМИРОВКА (MinMax по негативной выборке)
+  leader_max_run_norm = (leader_max_run - 1.0000) / (4.0000 - 1.0000)
+  leader_score_norm = (leader_score - 10.0000) / (49.0000 - 10.0000)
+  fcG.SL_norm = (fcG.SL - 0.0317) / (13.4000 - 0.0317)
+  peptide_start_norm = (peptide_start - 1.0000) / (219.0000 - 1.0000)
+  reg_ratio_norm = (reg_ratio - 0.0770) / (0.7750 - 0.0770)
+  G23.len_norm = (G23.len - -0.6033) / (-0.0069 - -0.6033)
+  ddG.SL_norm = (ddG.SL - -17.5000) / (20.8000 - -17.5000)
+  overlap_norm = (overlap - 5.0000) / (41.0000 - 5.0000)
+  mul_prob34_norm = (mul_prob34 - 0.0000) / (0.3747 - 0.0000)
+  freq_MFE34_norm = (freq_MFE34 - 0.0000) / (0.5595 - 0.0000)
+  mul_sl34_prob_norm = (mul_sl34_prob - 0.1231) / (0.8104 - 0.1231)
+  T_after_peptide_norm = (T_after_peptide - 0.0000) / (1.0000 - 0.0000)
+  dist_peptide_T_norm = (dist_peptide_T - -49.0000) / (215.0000 - -49.0000)
+  peptide_length_norm = (peptide_length - 12.0000) / (50.0000 - 12.0000)
+  Gfold34.G.1_norm = (Gfold34.G.1 - 0.0000) / (34.7000 - 0.0000)
+  len_ratio_norm = (len_ratio - 0.5946) / (3.9444 - 0.5946)
+
+ШАГ 3: ВЗВЕШЕННАЯ СУММА (веса = Cohen's d)
+  score += 2.5005 * leader_max_run_norm
+  score += 1.1535 * leader_score_norm
+  score += 1.0488 * fcG.SL_norm
+  score += -0.9972 * peptide_start_norm
+  score += 0.9962 * reg_ratio_norm
+  score += -0.9675 * G23.len_norm
+  score += -0.7821 * ddG.SL_norm
+  score += -0.6793 * overlap_norm
+  score += 0.6587 * mul_prob34_norm
+  score += 0.6469 * freq_MFE34_norm
+  score += 0.5914 * mul_sl34_prob_norm
+  score += 0.5807 * T_after_peptide_norm
+  score += 0.5654 * dist_peptide_T_norm
+  score += 0.5317 * peptide_length_norm
+  score += 0.5266 * Gfold34.G.1_norm
+  score += 0.5200 * len_ratio_norm
+  score = 1.1258 (пример)
+
+ШАГ 4: ВЕРОЯТНОСТЬ
+  prob = (score - -0.1076) / (10.0866 - -0.1076)
+  prob = max(0, min(1, prob))
+
+ШАГ 5: ПОРОГ
+  Класс = ПОЗИТИВНЫЙ (аттенюатор) если prob >= 0.4472
+
+МЕТРИКИ (на обучающей выборке):
+  AUC-ROC:   0.9887
+  F1-score:  0.8500
+  Precision: 0.8947
+  Recall:    0.8095
+  Threshold: 0.4472

@@ -1,0 +1,71 @@
+organism,strain,start,end,length,chain,overlapping_genes,next_gene,distance_to_next_gene,prev_gene,distance_to_prev_gene,original_start,original_end
+BacillusSubtilis,AL009126.3,429874,430124,251,+,rapC [+]; rapC [+]; phrC [+] и ещё 1,yczM [-],61,yclK [+],1206.0,430073,430174
+BacillusSubtilis,AL009126.3,1603371,1603621,251,+,bpr [+]; bpr [+],spoIIGA [+],158,ftsZ [+],4391.0,1603570,1603671
+BacillusSubtilis,AL009126.3,2273578,2273828,251,+,bsrG [+]; bsrG [+]; asrG [-],yokL [-],161,yolA [-],215.0,2273777,2273878
+BacillusSubtilis,AL009126.3,2587405,2587655,251,+,yqgB [+]; yqgB [+],yqgA [-],341,yqgC [-],702.0,2587604,2587705
+BacillusSubtilis,AL009126.3,2879646,2879896,251,+,ysxD [+]; ysxD [+]; engB [-] и ещё 1,lonA [-],570,hemA [-],513.0,2879845,2879946
+BacillusSubtilis,AL009126.3,3512252,3512502,251,+,lutP [+]; lutP [+]; sigL [-] и ещё 1,yvfG [+],1385,lutR [-],1762.0,3512451,3512552
+BacillusSubtilis,AL009126.3,3914063,3914313,251,+,ywcE [+]; ywcE [+],qoxD [-],2,rodA [-],550.0,3914262,3914363
+BacillusSubtilis,NC_000964.3,839089,839339,251,+,yflI [-]; yflI [-]; yflH [-] и ещё 1,mapB [-],396,yflJ [-],169.0,839288,839389
+BacillusSubtilis,NC_000964.3,1539782,1540032,251,+,None,nprE [-],4,yktD [-],98.0,1539981,1540082
+BacillusSubtilis,NC_000964.3,2149826,2150076,251,+,cgeB [+]; cgeB [+],phyC [-],32,cgeA [+],749.0,2150025,2150126
+BacillusSubtilis,NC_000964.3,2273579,2273829,251,+,bsrG [+]; bsrG [+]; asrG [-],yokL [-],160,yolA [-],216.0,2273778,2273879
+BacillusSubtilis,NC_000964.3,2409850,2409898,49,-,fer [+]; fer [+],fmnP [-],119,gmmB [-],387.0,2409948,2410049
+BacillusSubtilis,NC_000964.3,2591261,2591309,49,-,yqfW [+]; yqfW [+],zur [-],119,yqfX [-],590.0,2591359,2591460
+BacillusSubtilis,NC_000964.3,2879650,2879900,251,+,ysxD [+]; ysxD [+]; engB [-] и ещё 1,lonA [-],566,hemA [-],517.0,2879849,2879950
+BacillusSubtilis,NC_000964.3,3512253,3512503,251,+,lutP [+]; lutP [+]; sigL [-] и ещё 1,yvfG [+],1384,lutR [-],1763.0,3512452,3512553
+BacillusSubtilis,NC_000964.3,3914067,3914317,251,+,ywcE [+]; ywcE [+]; qoxD [-] и ещё 1,qoxC [-],374,rodA [-],554.0,3914266,3914367
+CaulobacterCrescentus,CP001340.1,522893,523143,251,+,CCNA_00507 [+]; CCNA_00507 [+],CCNA_00508 [-],11,CCNA_00506 [+],658.0,523092,523193
+CaulobacterCrescentus,CP001340.1,901664,901914,251,+,fljN [+]; fljN [+],fljO [+],277,CCNA_R0017 [+],960.0,901863,901964
+CaulobacterCrescentus,CP001340.1,1679660,1679910,251,+,CCNA_01561 [+]; CCNA_01561 [+],CCNA_01562 [+],265,CCNA_01560 [+],17.0,1679859,1679960
+CaulobacterCrescentus,CP001340.1,2327678,2327928,251,+,CCNA_02174 [+]; CCNA_02174 [+]; CCNA_02175 [-] и ещё 1,CCNA_02176 [+],488,CCNA_02173 [+],837.0,2327877,2327978
+CaulobacterCrescentus,CP001340.1,2884455,2884705,251,+,CCNA_02721 [+]; CCNA_02721 [+],hfaE [-],20,CCNA_02720 [+],2819.0,2884654,2884755
+CaulobacterCrescentus,CP001340.1,3705474,3705724,251,+,CCNA_03548 [+]; CCNA_03548 [+],CCNA_03549 [-],18,ldpF [+],1325.0,3705673,3705774
+ClostridioidesDifficile,CP010905.2,1433194,1433444,251,+,CDIF630_01399 [+]; CDIF630_01399 [+],rnc [+],98,efp [+],362.0,1433393,1433494
+ClostridioidesDifficile,CP010905.2,2897635,2897683,49,-,None,leuS [-],175,CDIF630_02771 [-],631.0,2897733,2897834
+Escherichia coli,CP009273.1,58,308,251,+,thrL [+]; thrL [+],thrA [+],29,None,,257,358
+Escherichia coli,CP009273.1,125634,125884,251,+,lpd [+]; lpd [+],yacH [-],10,aceF [+],1560.0,125833,125934
+Escherichia coli,CP009273.1,953992,954242,251,+,serC [+]; serC [+],aroA [+],26,ycaP [+],1082.0,954191,954292
+Escherichia coli,CP009273.1,1898792,1899042,251,+,manZ [+]; manZ [+],yobD [+],16,manY [+],653.0,1898991,1899092
+Escherichia coli,CP009273.1,2730830,2731080,251,+,raiA [+]; raiA [+]; pheL [+] и ещё 1,pheA [+],24,bamD [+],588.0,2731029,2731130
+Escherichia coli,CP009273.1,3243263,3243513,251,+,yqjE [+]; yqjE [+]; yqjK [+] и ещё 1,yqjF [+],408,yqjD [+],224.0,3243462,3243563
+Escherichia coli,CP009273.1,3879882,3880132,251,+,yidC [+]; yidC [+],mnmE [+],56,yidD [+],1449.0,3880081,3880182
+Escherichia coli,NC_000913.3,59,309,251,+,thrL [+]; thrL [+],thrA [+],28,None,,258,359
+Escherichia coli,NC_000913.3,129146,129396,251,+,lpd [+]; lpd [+],yacH [-],11,aceF [+],1559.0,129345,129446
+Escherichia coli,NC_000913.3,958537,958787,251,+,serC [+]; serC [+],aroA [+],25,ycaP [+],1083.0,958736,958837
+Escherichia coli,NC_000913.3,1104697,1104947,251,+,csgA [+]; csgA [+],csgC [+],14,csgB [+],291.0,1104896,1104997
+Escherichia coli,NC_000913.3,1904535,1904785,251,+,manZ [+]; manZ [+],yobD [+],16,manY [+],653.0,1904734,1904835
+Escherichia coli,NC_000913.3,2089892,2090142,251,+,hisL [+]; hisL [+],hisG [+],50,yefM [-],179.0,2090091,2090192
+Escherichia coli,NC_000913.3,2534229,2534277,49,-,ptsI [+]; ptsI [+],crr [+],1557,ptsH [+],208.0,2534327,2534428
+Escherichia coli,NC_000913.3,2737471,2737721,251,+,raiA [+]; raiA [+]; raiZ [+] и ещё 2,pheA [+],24,bamD [+],588.0,2737670,2737771
+Escherichia coli,NC_000913.3,3886520,3886770,251,+,yidC [+]; yidC [+],mnmE [+],58,yidD [+],1447.0,3886719,3886820
+Escherichia coli,NC_000913.3,4431068,4431318,251,+,cycA [+]; cycA [+],ytfE [-],3,fklB [+],1513.0,4431267,4431368
+PseudomonasAeruginosa,NC_002516.2,674840,675090,251,+,PA0613 [+]; PA0613 [+],PA0614 [+],300,ptrB [+],221.0,675039,675140
+PseudomonasAeruginosa,NC_002516.2,733382,733632,251,+,hemO [+]; hemO [+],PA0673 [-],41,PA0671 [-],729.0,733581,733682
+PseudomonasAeruginosa,NC_002516.2,865311,865561,251,+,PA0789 [+]; PA0789 [+],PA0790 [-],75,PA0788a [+],1647.0,865510,865611
+PseudomonasAeruginosa,NC_002516.2,2235109,2235359,251,+,PA2042 [+]; PA2042 [+],PA2043 [+],71,PA2041 [+],1517.0,2235308,2235409
+PseudomonasAeruginosa,NC_002516.2,2468885,2469135,251,+,pslL [+]; pslL [+],pslM [+],151,pslK [+],936.0,2469084,2469185
+PseudomonasAeruginosa,NC_002516.2,4252402,4252652,251,+,leuA [+]; leuA [+],PA3793 [-],25,PA3791 [-],1946.0,4252601,4252702
+PseudomonasAeruginosa,NC_002516.2,4980794,4981044,251,+,algW [+]; algW [+],hisC1 [-],2,PA4445 [-],1077.0,4980993,4981094
+PseudomonasAeruginosa,NC_002516.2,5640432,5640682,251,+,aceF [+]; aceF [+],PA5017 [+],328,aceE [+],1628.0,5640631,5640732
+PseudomonasAeruginosa,NC_002516.2,5836207,5836457,251,+,PA5183 [+]; PA5183 [+],PA5183a [-],13,PA5182 [+],312.0,5836406,5836507
+StreptococcusPneumoniae,CP027540.1,836270,836520,251,+,SPV_0817 [+]; SPV_0817 [+],SPV_2250 [-],13,SPV_2249 [+],514.0,836469,836570
+StreptococcusPneumoniae,NC_003028.3,879487,879737,251,+,SP_RS04575 [+]; SP_RS04575 [+],SP_RS04580 [-],15,SP_RS04570 [+],512.0,879686,879787
+StreptomycesAvermitilis,BA000030.4,6003418,6003668,251,+,rplQ [+]; rplQ [+],truA [+],39,rpoA [+],486.0,6003617,6003718
+StreptomycesAvermitilis,BA000030.4,8120613,8120863,251,+,SAVERM_6800 [+]; SAVERM_6800 [+],SAVERM_6801 [+],58,pkn30 [-],725.0,8120812,8120913
+StreptomycesClavuligerus,CP027858.1,2702839,2703089,251,+,CRV15_11115 [-],CRV15_11120 [+],88,CRV15_11110 [+],114.0,2703038,2703139
+StreptomycesClavuligerus,CP027858.1,5472798,5472846,49,-,CRV15_23100 [-]; CRV15_23100 [-],CRV15_23105 [-],193,CRV15_23095 [+],185.0,5472896,5472997
+StreptomycesCoelicolor,NC_003888.3,5968475,5968725,251,+,SC_RS29585 [+]; SC_RS29585 [+],SC_RS29590 [+],17,SC_RS29580 [+],1298.0,5968674,5968775
+VibrioNatriegens,CP009977.1,267831,268081,251,+,PN96_01345 [+]; PN96_01345 [+],PN96_01350 [-],17,aceF [+],1552.0,268030,268131
+VibrioNatriegens,CP009977.1,348900,349150,251,+,PN96_01665 [+]; PN96_01665 [+],PN96_01670 [+],281,truB [+],221.0,349099,349200
+VibrioNatriegens,CP009977.1,1601046,1601296,251,+,PN96_07365 [+]; PN96_07365 [+],PN96_07370 [-],127,PN96_07360 [+],542.0,1601245,1601346
+VibrioNatriegens,CP009977.1,2080599,2080849,251,+,None,PN96_09470 [+],127,PN96_09465 [+],112.0,2080798,2080899
+VibrioNatriegens,CP009977.1,2141558,2141808,251,+,PN96_09855 [+],ubiF [-],20,PN96_09850 [+],2.0,2141757,2141858
+VibrioNatriegens,CP009977.1,2352297,2352547,251,+,PN96_10775 [+]; PN96_10775 [+],pheA [+],14,PN96_10770 [+],635.0,2352496,2352597
+VibrioNatriegens,CP009977.1,861268,861316,49,-,PN96_03955 [+]; PN96_03955 [+],PN96_03960 [-],234,PN96_03950 [-],1148.0,861366,861467
+VibrioNatriegens,CP009977.1,2111467,2111515,49,-,PN96_09610 [+]; PN96_09610 [+],PN96_09615 [-],161,PN96_09605 [+],355.0,2111565,2111666
+VibrioNatriegens,CP009977.1,2918097,2918347,251,+,PN96_13350 [+]; PN96_13350 [+],trmE [+],86,PN96_13345 [+],1647.0,2918296,2918397
+VibrioNatriegens,CP009978.1,742257,742507,251,+,folE [+]; folE [+]; PN96_18210 [-] и ещё 1,PN96_18215 [-],1290,PN96_18200 [-],726.0,742456,742557
+VibrioParahaemolyticus,NC_004603.1,800508,800758,251,+,VP_RS03755 [+]; VP_RS03755 [+],gltX [+],118,chiP [+],530.0,800707,800808
+ZymomonasMobilis,CP023715.1,1607613,1607863,251,+,cydB [+]; cydB [+]; ZMO1_ZMO2021 [+] и ещё 1,ZMO1_ZMO1573 [+],89,cydA [+],1000.0,1607812,1607913
+ZymomonasMobilis,CP023715.1,1882069,1882117,49,-,ZMO1_ZMO1838 [-]; ZMO1_ZMO1838 [-],ZMO1_ZMO2029 [-],410,modD [+],145.0,1882167,1882268
